@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timetable Management</title>
+    <link rel="stylesheet" href="css/timetable.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+
+        <h1>📅 Timetable Management</h1>
+
+        <div>
+
+            <button class="dashboard-btn" onclick="goDashboard()">
+                🏠 Dashboard
+            </button>
+
+            <button class="add-btn" onclick="openForm()">
+                ➕ Add Class
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Subject..."
+            onkeyup="searchTimetable()">
+
+    </div>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Faculty</th>
+            <th>Room</th>
+            <th>Time</th>
+            <th>Action</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="timetableTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<div class="popup" id="popup">
+
+    <div class="popup-content">
+
+        <h2 id="popupTitle">
+            Add Timetable
+        </h2>
+
+        <input id="day" placeholder="Day (Monday)">
+
+        <input id="subject" placeholder="Subject">
+
+        <input id="faculty" placeholder="Faculty">
+
+        <input id="room" placeholder="Room Number">
+
+        <input id="time" type="time">
+
+        <div class="buttons">
+
+            <button onclick="saveTimetable()">
+                Save
+            </button>
+
+            <button class="cancel" onclick="closeForm()">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/timetable.js"></script>
+
+</body>
+</html>

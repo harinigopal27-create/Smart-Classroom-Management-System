@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Exam Management</title>
+
+
+<link rel="stylesheet" href="css/exam.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<div class="top-bar">
+
+
+<h1>📝 Exam Management</h1>
+
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Add Exam
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="search-box">
+
+
+<input 
+
+type="text"
+
+id="search"
+
+placeholder="Search Exam..."
+
+onkeyup="searchExam()">
+
+
+</div>
+
+
+
+
+
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>ID</th>
+
+<th>Exam Name</th>
+
+<th>Course</th>
+
+<th>Date</th>
+
+<th>Time</th>
+
+<th>Room</th>
+
+<th>Total Marks</th>
+
+<th>Action</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+
+<tbody id="examTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- POPUP FORM -->
+
+
+<div class="popup" id="popup">
+
+
+
+<div class="popup-content">
+
+
+
+<h2 id="popupTitle">
+
+➕ Add Exam
+
+</h2>
+
+
+
+
+
+<input id="examName" placeholder="Exam Name">
+
+
+
+<input id="course" placeholder="Course Name">
+
+
+
+<input id="date" type="date">
+
+
+
+<input id="time" placeholder="Exam Time">
+
+
+
+<input id="room" placeholder="Exam Room">
+
+
+
+<input id="marks" type="number" placeholder="Total Marks">
+
+
+
+
+
+
+<div class="buttons">
+
+
+
+<button onclick="saveExam()">
+
+Save
+
+</button>
+
+
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<script src="js/exam.js"></script>
+
+
+</body>
+
+</html>

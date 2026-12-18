@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Result Management</title>
+
+
+<link rel="stylesheet" href="css/results.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="container">
+
+
+
+<!-- HEADER -->
+
+<div class="top-bar">
+
+
+<h1>📈 Result Management</h1>
+
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Add Result
+
+</button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- SEARCH AREA -->
+
+
+<div class="search-box">
+
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search Student Result..."
+
+onkeyup="searchResult()">
+
+
+
+
+
+
+<input
+
+type="text"
+
+id="deptSearch"
+
+placeholder="Enter Department">
+
+
+
+
+
+
+<button onclick="searchDepartment()">
+
+🔍 Search Dept
+
+</button>
+
+
+
+
+
+<button class="all-btn" onclick="showAllResults()">
+
+📋 ALL
+
+</button>
+
+
+
+
+
+
+<button class="pass-btn" onclick="showPassStudents()">
+
+✅ PASS
+
+</button>
+
+
+
+
+
+
+<button class="fail-btn" onclick="showFailStudents()">
+
+❌ FAIL
+
+</button>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- TABLE -->
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>ID</th>
+
+<th>Student Name</th>
+
+<th>Department</th>
+
+<th>Course</th>
+
+<th>Exam Name</th>
+
+<th>Marks</th>
+
+<th>Grade</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody id="resultTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- POPUP FORM -->
+
+
+<div class="popup" id="popup">
+
+
+<div class="popup-content">
+
+
+
+<h2 id="popupTitle">
+
+➕ Add Result
+
+</h2>
+
+
+
+
+
+<input
+
+id="studentName"
+
+placeholder="Student Name">
+
+
+
+
+
+<!-- EMPTY DEPARTMENT FIELD -->
+
+<input
+
+id="department"
+
+placeholder="Enter Department">
+
+
+
+
+
+<input
+
+id="course"
+
+placeholder="Course Name">
+
+
+
+
+
+<input
+
+id="exam"
+
+placeholder="Exam Name">
+
+
+
+
+
+<input
+
+id="marks"
+
+type="number"
+
+placeholder="Enter Marks">
+
+
+
+
+
+
+
+<div class="buttons">
+
+
+
+<button onclick="saveResult()">
+
+Save
+
+</button>
+
+
+
+
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script src="js/results.js"></script>
+
+
+</body>
+
+</html>

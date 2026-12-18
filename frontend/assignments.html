@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Assignment Management</title>
+
+<link rel="stylesheet" href="css/assignments.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- HEADER -->
+
+<div class="top-bar">
+
+
+<h1>📚 Assignment Management</h1>
+
+
+<div class="top-buttons">
+
+
+<a href="dashboard.html" class="dashboard-btn">
+🏠 Dashboard
+</a>
+
+
+<a href="students.html" class="back-btn">
+🎓 Students
+</a>
+
+
+<button class="add-btn" onclick="openForm()">
+➕ Add Assignment
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+
+<input 
+type="text"
+id="search"
+placeholder="🔍 Search Student..."
+onkeyup="searchAssignment()"
+>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ASSIGNMENT REPORTS -->
+
+
+<div class="filter-section">
+
+
+<h2>
+📊 Assignment Reports
+</h2>
+
+
+
+<div class="filter-row">
+
+
+
+<input 
+type="text"
+id="departmentFilter"
+placeholder="Enter Department"
+>
+
+
+
+<button onclick="filterDepartment()">
+🔍 Search Department
+</button>
+
+
+
+
+<button onclick="showCompleted(1)">
+Assignment 1 ✅ Completed
+</button>
+
+
+<button onclick="showNotCompleted(1)">
+Assignment 1 ❌ Not Completed
+</button>
+
+
+
+
+
+<button onclick="showCompleted(2)">
+Assignment 2 ✅ Completed
+</button>
+
+
+<button onclick="showNotCompleted(2)">
+Assignment 2 ❌ Not Completed
+</button>
+
+
+
+
+
+
+<button onclick="showCompleted(3)">
+Assignment 3 ✅ Completed
+</button>
+
+
+<button onclick="showNotCompleted(3)">
+Assignment 3 ❌ Not Completed
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- TABLE -->
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Student Name</th>
+
+<th>Department</th>
+
+<th>Assignment 1</th>
+
+<th>Status</th>
+
+<th>Assignment 2</th>
+
+<th>Status</th>
+
+<th>Assignment 3</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="assignmentTable">
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- POPUP FORM -->
+
+
+<div class="popup" id="popup">
+
+
+<div class="popup-content">
+
+
+<h2>
+📚 Add Assignment
+</h2>
+
+
+
+<input 
+id="studentName"
+placeholder="Student Name"
+>
+
+
+
+
+<input 
+id="department"
+placeholder="Enter Department"
+>
+
+
+
+
+
+<input 
+id="assignment1"
+placeholder="Assignment 1 Name"
+>
+
+
+<select id="status1">
+
+
+<option>
+✔ Completed
+</option>
+
+
+<option>
+❌ Not Completed
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<input 
+id="assignment2"
+placeholder="Assignment 2 Name"
+>
+
+
+<select id="status2">
+
+
+<option>
+✔ Completed
+</option>
+
+
+<option>
+❌ Not Completed
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+
+<input 
+id="assignment3"
+placeholder="Assignment 3 Name"
+>
+
+
+<select id="status3">
+
+
+<option>
+✔ Completed
+</option>
+
+
+<option>
+❌ Not Completed
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+
+<button onclick="saveAssignment()">
+Save
+</button>
+
+
+<button onclick="closeForm()">
+Cancel
+</button>
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<script src="js/assignments.js"></script>
+
+
+</body>
+
+</html>

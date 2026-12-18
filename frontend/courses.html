@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Course Management</title>
+
+<link rel="stylesheet" href="css/course.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top-bar">
+
+<h1>📚 Course Management</h1>
+
+<div>
+
+<button class="dashboard-btn" onclick="goDashboard()">
+🏠 Dashboard
+</button>
+
+<button class="add-btn" onclick="openForm()">
+➕ Add Course
+</button>
+
+</div>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search Course..."
+onkeyup="searchCourse()">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Course Code</th>
+
+<th>Course Name</th>
+
+<th>Department</th>
+
+<th>Faculty</th>
+
+<th>Duration</th>
+
+<th>Credits</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="courseTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="popup" id="popup">
+
+<div class="popup-content">
+
+<h2 id="popupTitle">
+Add Course
+</h2>
+
+<input id="code" placeholder="Course Code">
+
+<input id="courseName" placeholder="Course Name">
+
+<input id="department" placeholder="Department">
+
+<input id="faculty" placeholder="Faculty Name">
+
+<input id="duration" placeholder="Duration">
+
+<input id="credits" placeholder="Credits">
+
+<div class="buttons">
+
+<button onclick="saveCourse()">
+Save
+</button>
+
+<button class="cancel" onclick="closeForm()">
+Cancel
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/course.js"></script>
+
+</body>
+
+</html>

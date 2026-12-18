@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Smart Classroom Dashboard</title>
+
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+
+<h2>🎓 Smart Classroom</h2>
+
+
+<ul>
+
+
+<li onclick="openPage('dashboard.html')">
+🏠 Dashboard
+</li>
+
+
+<li onclick="openPage('students.html')">
+👨‍🎓 Students
+</li>
+
+
+<li onclick="openPage('teachers.html')">
+👨‍🏫 Teachers
+</li>
+
+
+<li onclick="openPage('courses.html')">
+📚 Courses
+</li>
+
+
+<li onclick="openPage('timetable.html')">
+📅 Timetable
+</li>
+
+
+<li onclick="openPage('attendance.html')">
+✅ Attendance
+</li>
+
+
+<li onclick="openPage('assignments.html')">
+📝 Assignments
+</li>
+
+
+
+<li onclick="openPage('exam.html')">
+📝 Exam Management
+</li>
+
+
+
+<li onclick="openPage('results.html')">
+📈 Result Management
+</li>
+
+
+
+<li onclick="openPage('classroom.html')">
+🏫 Classroom Management
+</li>
+
+
+
+<li onclick="openPage('notifications.html')">
+🔔 Notifications
+</li>
+
+
+
+<li onclick="openPage('leave.html')">
+📋 Leave Management
+</li>
+
+
+
+<li onclick="openPage('reports.html')">
+📊 Reports
+</li>
+
+
+
+<li onclick="openPage('settings.html')">
+⚙ Settings
+</li>
+
+
+
+</ul>
+
+
+
+
+
+<button onclick="logout()">
+
+🚪 Logout
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+
+<div class="content">
+
+
+<h1>
+
+Welcome <span id="user">Admin</span> 🎉
+
+</h1>
+
+
+<p>
+
+Smart Classroom Management System
+
+</p>
+
+
+
+
+
+
+
+<!-- DASHBOARD CARDS -->
+
+
+<div class="cards">
+
+
+
+
+
+<div class="card blue"
+onclick="openPage('students.html')">
+
+<h2>👨‍🎓</h2>
+
+<h3>Students</h3>
+
+<h1 id="studentCount">
+
+120
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card pink"
+onclick="openPage('teachers.html')">
+
+<h2>👨‍🏫</h2>
+
+<h3>Teachers</h3>
+
+<h1>
+
+25
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card green"
+onclick="openPage('courses.html')">
+
+<h2>📚</h2>
+
+<h3>Courses</h3>
+
+<h1>
+
+15
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card orange"
+onclick="openPage('attendance.html')">
+
+<h2>✅</h2>
+
+<h3>Attendance</h3>
+
+<h1>
+
+95%
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card purple"
+onclick="openPage('assignments.html')">
+
+<h2>📝</h2>
+
+<h3>Assignments</h3>
+
+<h1>
+
+45
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card red"
+onclick="openPage('exam.html')">
+
+<h2>📝</h2>
+
+<h3>Exams</h3>
+
+<h1>
+
+10
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card yellow"
+onclick="openPage('results.html')">
+
+<h2>📈</h2>
+
+<h3>Results</h3>
+
+<h1>
+
+85%
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card cyan"
+onclick="openPage('classroom.html')">
+
+<h2>🏫</h2>
+
+<h3>Classrooms</h3>
+
+<h1>
+
+12
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card violet"
+onclick="openPage('notifications.html')">
+
+<h2>🔔</h2>
+
+<h3>Notifications</h3>
+
+<h1>
+
+8
+
+</h1>
+
+</div>
+
+
+
+
+
+
+<div class="card teal"
+onclick="openPage('leave.html')">
+
+<h2>📋</h2>
+
+<h3>Leave Requests</h3>
+
+<h1>
+
+20
+
+</h1>
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="js/dashboard.js"></script>
+
+
+</body>
+
+</html>

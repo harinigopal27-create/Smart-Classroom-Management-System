@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notification Management</title>
+
+<link rel="stylesheet" href="css/notifications.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="top-bar">
+
+
+<h1>🔔 Notification Management</h1>
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Add Notification
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+
+<input 
+type="text"
+id="search"
+placeholder="Search Notification..."
+onkeyup="searchNotification()">
+
+
+
+<input 
+type="text"
+id="deptSearch"
+placeholder="Enter Department">
+
+
+
+<button onclick="searchDepartment()">
+
+🔍 Search Dept
+
+</button>
+
+
+
+<button class="important-btn" onclick="showImportant()">
+
+⭐ Important
+
+</button>
+
+
+
+<button class="all-btn" onclick="showAll()">
+
+📋 All
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Title</th>
+
+<th>Message</th>
+
+<th>Department</th>
+
+<th>Date</th>
+
+<th>Priority</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="notificationTable">
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ADD FORM -->
+
+
+<div class="popup" id="popup">
+
+
+<div class="popup-content">
+
+
+<h2 id="popupTitle">
+
+➕ Add Notification
+
+</h2>
+
+
+
+<input id="title" placeholder="Notification Title">
+
+
+
+<textarea id="message"
+placeholder="Notification Message"></textarea>
+
+
+
+<input id="department"
+placeholder="Enter Department">
+
+
+
+<input id="date"
+type="date">
+
+
+
+<select id="priority">
+
+
+<option value="High">
+High
+</option>
+
+
+<option value="Medium">
+Medium
+</option>
+
+
+<option value="Low">
+Low
+</option>
+
+
+</select>
+
+
+
+
+<div class="buttons">
+
+
+<button onclick="saveNotification()">
+
+Save
+
+</button>
+
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- AUTO ALERT -->
+
+
+<div class="alert-popup" id="alertPopup">
+
+
+<div class="alert-box">
+
+
+<h2>
+
+🔔 Today's Notification
+
+</h2>
+
+
+<p id="alertMessage"></p>
+
+
+
+<button onclick="closeAlert()">
+
+OK
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<script src="js/notifications.js"></script>
+
+
+</body>
+
+</html>

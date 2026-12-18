@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reports Management</title>
+
+    <link rel="stylesheet" href="css/reports.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ===========================
+            HEADER
+    ============================ -->
+
+    <div class="top-bar">
+
+        <h1>📊 Reports Management Dashboard</h1>
+
+        <button class="dashboard-btn"
+                onclick="goDashboard()">
+
+            🏠 Dashboard
+
+        </button>
+
+    </div>
+
+    <!-- ===========================
+            SEARCH
+    ============================ -->
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="department"
+            placeholder="🏢 Search Department">
+
+        <button onclick="searchDepartment()">
+
+            🔍 Search
+
+        </button>
+
+        <button onclick="showAllReports()">
+
+            📊 Show All
+
+        </button>
+
+    </div>
+
+    <!-- ===========================
+            ACTION BUTTONS
+    ============================ -->
+
+    <div class="action-buttons">
+
+        <button onclick="generateReports()">
+
+            📄 Generate Report
+
+        </button>
+
+        <button onclick="printReports()">
+
+            🖨 Print Report
+
+        </button>
+        
+
+    </div>
+
+    <!-- ===========================
+            REPORT CARDS
+    ============================ -->
+
+    <div class="report-grid" id="reportGrid">
+
+        <!-- STUDENTS -->
+
+        <div class="report-card student"
+             onclick="viewReport('Students')">
+
+            <h2>👨‍🎓 Students</h2>
+
+            <h3 id="studentCount">0</h3>
+
+            <p>Total Students</p>
+
+        </div>
+
+        <!-- TEACHERS -->
+
+        <div class="report-card teacher"
+             onclick="viewReport('Teachers')">
+
+            <h2>👨‍🏫 Teachers</h2>
+
+            <h3 id="teacherCount">0</h3>
+
+            <p>Total Teachers</p>
+
+        </div>
+
+        <!-- ATTENDANCE -->
+
+        <div class="report-card attendance"
+             onclick="viewReport('Attendance')">
+
+            <h2>📅 Attendance</h2>
+
+            <h3 id="attendanceCount">0</h3>
+
+            <p>Total Attendance</p>
+
+        </div>
+
+        <!-- ASSIGNMENTS -->
+
+        <div class="report-card assignment"
+             onclick="viewReport('Assignments')">
+
+            <h2>📚 Assignments</h2>
+
+            <h3 id="assignmentCount">0</h3>
+
+            <p>Total Assignments</p>
+
+        </div>
+
+        <!-- EXAMS -->
+
+        <div class="report-card exam"
+             onclick="viewReport('Exams')">
+
+            <h2>📝 Exams</h2>
+
+            <h3 id="examCount">0</h3>
+
+            <p>Total Exams</p>
+
+        </div>
+
+        <!-- RESULTS -->
+
+        <div class="report-card result"
+             onclick="viewReport('Results')">
+
+            <h2>📈 Results</h2>
+
+            <h3 id="resultCount">0</h3>
+
+            <p>Total Results</p>
+
+        </div>  
+        <!-- LEAVES -->
+
+        <div class="report-card leave"
+             onclick="viewReport('Leaves')">
+
+            <h2>📝 Leaves</h2>
+
+            <h3 id="leaveCount">0</h3>
+
+            <p>Total Leave Requests</p>
+
+        </div>
+
+        <!-- CLASSROOM -->
+
+        <div class="report-card classroom"
+             onclick="viewReport('Classroom')">
+
+            <h2>🏫 Classroom</h2>
+
+            <h3 id="classroomCount">0</h3>
+
+            <p>Total Classrooms</p>
+
+        </div>
+
+        <!-- NOTIFICATIONS -->
+
+        <div class="report-card notification"
+             onclick="viewReport('Notification')">
+
+            <h2>🔔 Notifications</h2>
+
+            <h3 id="notificationCount">0</h3>
+
+            <p>Total Notifications</p>
+
+        </div>
+
+        <!-- COURSES -->
+
+        <div class="report-card course"
+             onclick="viewReport('Courses')">
+
+            <h2>📚 Courses</h2>
+
+            <h3 id="courseCount">0</h3>
+
+            <p>Total Courses</p>
+
+        </div>
+
+    </div>
+
+    <!-- ===========================
+            REPORTS SUMMARY
+    ============================ -->
+
+    <div class="summary-section">
+
+        <h2>
+
+            📋 Reports Summary
+
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Module</th>
+
+                    <th>Total Records</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="summaryTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- ===========================
+            MODULE REPORT VIEW
+    ============================ -->
+
+    <div id="reportView" style="display:none;">
+
+        <!-- BACK BUTTON -->
+
+        <button class="back-btn"
+                onclick="showAllReports()">
+
+            ⬅ Back to Reports
+
+        </button>
+
+        <!-- GRAPH -->
+
+        <div class="graph-section">
+
+            <h2 id="graphTitle">
+
+                📊 Module Analysis
+
+            </h2>
+
+            <div class="graph-box">
+
+                <canvas id="reportChart"></canvas>
+
+            </div>
+
+        </div>     
+        <!-- MODULE REPORT TABLE -->
+
+        <div class="module-report">
+
+            <h2 id="moduleTitle">
+
+                📋 Module Report
+
+            </h2>
+
+            <div class="table-container">
+
+                <table id="moduleTable">
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/reports.js"></script>
+
+</body>
+
+</html>              

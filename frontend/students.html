@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Management</title>
+
+
+<link rel="stylesheet" href="css/students.css">
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<!-- HEADER -->
+
+<div class="top-bar">
+
+
+<h1>
+👨‍🎓 Student Management
+</h1>
+
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Add Student
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- SEARCH AREA -->
+
+
+<div class="search-box">
+
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="🔍 Search Student Name / Roll No"
+
+onkeyup="searchStudent()"
+
+>
+
+
+
+
+<input
+
+type="text"
+
+id="deptSearch"
+
+placeholder="🏢 Search Department"
+
+>
+
+
+
+<button onclick="searchDepartment()">
+
+🏢 Search Dept
+
+</button>
+
+
+
+</div>
+
+<!-- STUDENT TABLE -->
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Roll No</th>
+
+<th>Age</th>
+
+<th>Year</th>
+
+<th>Department</th>
+
+<th>Phone</th>
+
+<th>Email</th>
+
+<th>Action</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody id="studentTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- POPUP FORM -->
+
+
+<div class="popup" id="popup">
+
+
+
+<div class="popup-content">
+
+
+
+<h2 id="popupTitle">
+
+➕ Add Student
+
+</h2>
+
+
+
+
+
+
+<input
+
+id="name"
+
+placeholder="Student Name"
+
+>
+
+
+
+
+
+
+<input
+
+id="rollNo"
+
+placeholder="Roll Number"
+
+>
+
+
+
+
+
+
+
+<input
+
+id="age"
+
+type="number"
+
+placeholder="Age"
+
+>
+
+
+
+
+
+
+
+<input
+
+id="year"
+
+placeholder="Year (I / II / III / IV)"
+
+>
+
+
+
+
+
+
+
+<input
+
+id="department"
+
+placeholder="Department"
+
+>
+
+
+
+
+
+
+
+<input
+
+id="phone"
+
+placeholder="Phone Number"
+
+>
+
+
+
+
+
+
+
+<input
+
+id="email"
+
+type="email"
+
+placeholder="Email"
+
+>
+
+
+
+
+
+
+
+
+<div class="buttons">
+
+
+
+<button onclick="saveStudent()">
+
+Save
+
+</button>
+
+
+
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script src="js/students.js"></script>
+
+
+</body>
+
+
+</html>

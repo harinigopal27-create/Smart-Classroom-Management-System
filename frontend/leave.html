@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Leave Management</title>
+
+
+<link rel="stylesheet" href="css/leave.css">
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<!-- HEADER -->
+
+
+<div class="top-bar">
+
+
+<h1>📝 Leave Management</h1>
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Apply Leave
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- SEARCH -->
+
+
+<div class="search-box">
+
+
+<input 
+type="text"
+id="search"
+placeholder="Search Leave..."
+onkeyup="searchLeave()">
+
+
+
+<input
+type="text"
+id="deptSearch"
+placeholder="Enter Department">
+
+
+
+<button onclick="searchDepartment()">
+
+🔍 Search Dept
+
+</button>
+
+
+
+<button class="pending-btn" onclick="showPending()">
+
+⏳ Pending
+
+</button>
+
+
+
+<button class="all-btn" onclick="showAll()">
+
+📋 All
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- TABLE -->
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Department</th>
+
+<th>Leave Type</th>
+
+<th>From Date</th>
+
+<th>To Date</th>
+
+<th>Reason</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+
+</tr>
+
+
+</thead>
+
+
+<tbody id="leaveTable">
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- POPUP -->
+
+
+<div class="popup" id="popup">
+
+
+<div class="popup-content">
+
+
+<h2 id="popupTitle">
+
+➕ Apply Leave
+
+</h2>
+
+
+
+
+<input 
+id="name"
+placeholder="Student / Teacher Name">
+
+
+
+
+
+<input
+id="department"
+placeholder="Enter Department">
+
+
+
+
+
+
+<select id="leaveType">
+
+
+<option>
+
+Medical Leave
+
+</option>
+
+
+<option>
+
+Casual Leave
+
+</option>
+
+
+<option>
+
+Permission
+
+</option>
+
+
+<option>
+
+Emergency Leave
+
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+
+<label>
+From Date
+</label>
+
+
+<input
+id="fromDate"
+type="date">
+
+
+
+
+
+<label>
+To Date
+</label>
+
+
+<input
+id="toDate"
+type="date">
+
+
+
+
+
+<textarea
+id="reason"
+placeholder="Leave Reason"></textarea>
+
+
+
+
+
+
+
+<div class="buttons">
+
+
+<button onclick="saveLeave()">
+
+Save
+
+</button>
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="js/leave.js"></script>
+
+
+</body>
+
+
+</html>

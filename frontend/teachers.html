@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Management</title>
+
+    <link rel="stylesheet" href="css/teacher.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+
+        <h1>👨‍🏫 Teacher Management</h1>
+
+        <div>
+
+            <button class="dashboard-btn" onclick="goDashboard()">
+                🏠 Dashboard
+            </button>
+
+            <button class="add-btn" onclick="openForm()">
+                ➕ Add Teacher
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Teacher..."
+            onkeyup="searchTeacher()">
+
+    </div>
+
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Subject</th>
+            <th>Department</th>
+            <th>Qualification</th>
+            <th>Experience</th>
+            <th>Action</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="teacherTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+
+
+<!-- Popup -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-content">
+
+        <h2 id="popupTitle">
+            Add Teacher
+        </h2>
+
+        <input id="name" placeholder="Teacher Name">
+
+        <input id="age" type="number" placeholder="Age">
+
+        <input id="phone" placeholder="Phone Number">
+
+        <input id="email" type="email" placeholder="Email">
+
+        <input id="subject" placeholder="Subject">
+        <input id="department" placeholder="Department">
+
+        <input id="qualification" placeholder="Qualification">
+
+        <input id="experience" placeholder="Experience (Years)">
+
+        <div class="buttons">
+
+            <button onclick="saveTeacher()">
+                Save
+            </button>
+
+            <button class="cancel" onclick="closeForm()">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="js/teacher.js"></script>
+
+</body>
+</html>

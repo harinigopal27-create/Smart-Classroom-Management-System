@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Attendance Management</title>
+
+
+<link rel="stylesheet" href="css/attendance.css">
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<!-- TOP BAR -->
+
+
+<div class="top-bar">
+
+
+<h1>
+📅 Attendance Management
+</h1>
+
+
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Mark Attendance
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- SEARCH AND FILTER -->
+
+
+<div class="search-box">
+
+
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="🔍 Search Student..."
+
+onkeyup="searchAttendance()"
+
+>
+
+
+
+
+<input
+
+type="text"
+
+id="deptSearch"
+
+placeholder="🏢 Enter Department (CSE / ALL)"
+
+>
+
+
+
+
+<button onclick="searchDepartment()">
+
+🏢 Department
+
+</button>
+
+
+
+
+
+<button onclick="showPresent()">
+
+🟢 Present
+
+</button>
+
+
+
+
+
+
+<button onclick="showAbsent()">
+
+🔴 Absent
+
+</button>
+
+
+
+
+
+
+<button onclick="showOD()">
+
+🟡 OD
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ATTENDANCE TABLE -->
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+
+<th>ID</th>
+
+<th>Student Name</th>
+
+<th>Roll No</th>
+
+<th>Department</th>
+
+<th>Date</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+<tbody id="attendanceTable">
+
+
+</tbody>
+
+
+</table>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- POPUP FORM -->
+
+
+<div class="popup" id="popup">
+
+
+
+<div class="popup-content">
+
+
+
+<h2 id="popupTitle">
+
+📅 Mark Attendance
+
+</h2>
+
+
+
+
+
+
+
+<input
+
+id="studentName"
+
+placeholder="Student Name"
+
+>
+
+
+
+
+
+<input
+
+id="rollNo"
+
+placeholder="Roll Number"
+
+>
+
+
+
+
+
+<input
+
+id="department"
+
+placeholder="Enter Department"
+
+>
+
+
+
+
+
+<input
+
+type="date"
+
+id="date"
+
+>
+
+
+
+
+
+
+
+
+
+<select id="status">
+
+
+
+<option value="Present">
+
+🟢 Present
+
+</option>
+
+
+
+
+<option value="Absent">
+
+🔴 Absent
+
+</option>
+
+
+
+
+
+<option value="OD">
+
+🟡 OD (On Duty)
+
+</option>
+
+
+
+</select>
+
+
+
+
+
+
+
+
+
+<div class="buttons">
+
+
+<button onclick="saveAttendance()">
+
+Save
+
+</button>
+
+
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<script src="js/attendance.js"></script>
+
+
+
+</body>
+
+
+</html>

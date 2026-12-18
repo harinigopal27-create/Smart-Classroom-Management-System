@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Classroom Management</title>
+
+<link rel="stylesheet" href="css/classroom.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- HEADER -->
+
+<div class="top-bar">
+
+
+<h1>🏫 Classroom Management</h1>
+
+
+
+<div>
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+
+<button class="add-btn" onclick="openForm()">
+
+➕ Add Classroom
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search Classroom..."
+
+onkeyup="searchClassroom()">
+
+
+
+
+
+<input
+
+type="text"
+
+id="deptSearch"
+
+placeholder="Enter Department">
+
+
+
+
+
+<button onclick="searchDepartment()">
+
+🔍 Search Dept
+
+</button>
+
+
+
+
+
+<button class="available-btn" onclick="showAvailable()">
+
+✅ Available
+
+</button>
+
+
+
+
+<button class="occupied-btn" onclick="showOccupied()">
+
+❌ Occupied
+
+</button>
+
+
+
+
+<button class="all-btn" onclick="showAll()">
+
+📋 All
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- TABLE -->
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Room No</th>
+
+<th>Block</th>
+
+<th>Floor</th>
+
+<th>Department</th>
+
+<th>Capacity</th>
+
+<th>Type</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="classroomTable">
+
+
+</tbody>
+
+
+</table>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- POPUP FORM -->
+
+
+<div class="popup" id="popup">
+
+
+<div class="popup-content">
+
+
+<h2 id="popupTitle">
+
+➕ Add Classroom
+
+</h2>
+
+
+
+
+
+<input
+
+id="room"
+
+placeholder="Room Number">
+
+
+
+
+
+<input
+
+id="block"
+
+placeholder="Block Name">
+
+
+
+
+
+<input
+
+id="floor"
+
+placeholder="Floor">
+
+
+
+
+
+
+<!-- YOU ENTER YOUR OWN DEPARTMENT -->
+
+<input
+
+id="department"
+
+placeholder="Enter Department">
+
+
+
+
+
+<input
+
+id="capacity"
+
+type="number"
+
+placeholder="Capacity">
+
+
+
+
+
+<input
+
+id="type"
+
+placeholder="Classroom Type">
+
+
+
+
+
+<select id="status">
+
+
+<option value="Available">
+
+Available
+
+</option>
+
+
+<option value="Occupied">
+
+Occupied
+
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<div class="buttons">
+
+
+<button onclick="saveClassroom()">
+
+Save
+
+</button>
+
+
+
+<button class="cancel" onclick="closeForm()">
+
+Cancel
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script src="js/classroom.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Settings Management</title>
+
+
+<link rel="stylesheet" href="css/settings.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+
+
+<h1>
+⚙️ Settings Management
+</h1>
+
+
+
+<button class="dashboard-btn" onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- SETTINGS CARD -->
+
+
+<div class="settings-card">
+
+
+
+<h2>
+👤 Profile Settings
+</h2>
+
+
+
+
+
+
+<label>
+Admin Name
+</label>
+
+
+<input
+
+type="text"
+
+id="adminName"
+
+placeholder="Enter Admin Name"
+
+>
+
+
+
+
+
+
+<label>
+Email
+</label>
+
+
+<input
+
+type="email"
+
+id="email"
+
+placeholder="Enter Email"
+
+>
+
+
+
+
+
+
+
+<label>
+Phone Number
+</label>
+
+
+<input
+
+type="text"
+
+id="phone"
+
+placeholder="Enter Phone Number"
+
+>
+
+
+
+
+
+
+
+<h2>
+🔐 Change Password
+</h2>
+
+
+
+
+
+<label>
+New Password
+</label>
+
+
+<input
+
+type="password"
+
+id="password"
+
+placeholder="Enter New Password"
+
+>
+
+
+
+
+
+
+
+
+
+<h2>
+🎨 Appearance
+</h2>
+
+
+
+
+
+<label>
+Select Theme
+</label>
+
+
+<select id="theme">
+
+
+<option value="default">
+
+💙 Default
+
+</option>
+
+
+
+<option value="dark">
+
+🌙 Dark Mode
+
+</option>
+
+
+
+<option value="green">
+
+💚 Green Theme
+
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+
+<h2>
+🔔 Notification Settings
+</h2>
+
+
+
+<div class="toggle-box">
+
+
+<label>
+
+Enable Notifications
+
+</label>
+
+
+<input
+
+type="checkbox"
+
+id="notification"
+
+checked
+
+>
+
+
+</div>
+
+
+
+
+
+
+
+
+<button class="save-btn" onclick="saveSettings()">
+
+💾 Save Settings
+
+</button>
+
+
+
+
+
+
+<p id="message"></p>
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="js/settings.js"></script>
+
+
+</body>
+
+</html>
