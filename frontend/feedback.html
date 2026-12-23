@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Feedback Management</title>
+
+    <link rel="stylesheet" href="css/feedback.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-bar">
+
+        <h1>📝 Student Feedback Management</h1>
+
+        <div>
+            <button class="dashboard-btn" onclick="goDashboard()">
+                🏠 Dashboard
+            </button>
+
+            <button class="add-btn" onclick="openForm()">
+                ➕ Submit Feedback
+            </button>
+        </div>
+
+    </div>
+
+    <!-- SUMMARY CARDS -->
+
+    <div class="summary-cards">
+
+        <div class="summary-card">
+            <h3>Total Feedback</h3>
+            <h2 id="totalCount">0</h2>
+        </div>
+
+        <div class="summary-card">
+            <h3>Pending</h3>
+            <h2 id="pendingCount">0</h2>
+        </div>
+
+        <div class="summary-card">
+            <h3>Reviewed</h3>
+            <h2 id="reviewedCount">0</h2>
+        </div>
+
+        <div class="summary-card">
+            <h3>Resolved</h3>
+            <h2 id="resolvedCount">0</h2>
+        </div>
+
+    </div>
+
+    <!-- FEEDBACK FORM -->
+
+    <div class="feedback-form" id="feedbackForm">
+
+        <h2>Submit Your Feedback</h2>
+
+        <form id="feedbackSubmitForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label>Department</label>
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option value="CSE">CSE</option>
+                <option value="AIML">AIML</option>
+                <option value="IT">IT</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+            </select>
+
+            <label>Feedback Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Teaching">Teaching</option>
+                <option value="Classroom Facilities">Classroom Facilities</option>
+                <option value="Infrastructure">Infrastructure</option>
+                <option value="Timetable">Timetable</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Rating</label>
+            <select id="rating" required>
+                <option value="">Select Rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Average</option>
+                <option value="1">1 - Poor</option>
+            </select>
+
+            <label>Comments</label>
+            <textarea id="comments" rows="4"
+                placeholder="Enter your feedback..." required></textarea>
+
+            <button type="submit" class="submit-btn">
+                Submit Feedback
+            </button>
+
+            <button type="button" class="cancel-btn" onclick="closeForm()">
+                Cancel
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- SEARCH AND FILTER -->
+
+    <div class="search-box">
+
+        <input type="text" id="search"
+            placeholder="Search student or comments..."
+            onkeyup="loadFeedback()">
+
+        <select id="deptFilter" onchange="loadFeedback()">
+            <option value="">All Departments</option>
+            <option value="CSE">CSE</option>
+            <option value="AIML">AIML</option>
+            <option value="IT">IT</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+        </select>
+
+        <select id="categoryFilter" onchange="loadFeedback()">
+            <option value="">All Categories</option>
+            <option value="Teaching">Teaching</option>
+            <option value="Classroom Facilities">Classroom Facilities</option>
+            <option value="Infrastructure">Infrastructure</option>
+            <option value="Timetable">Timetable</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <select id="ratingFilter" onchange="loadFeedback()">
+            <option value="">All Ratings</option>
+            <option value="5">5 Stars</option>
+            <option value="4">4 Stars</option>
+            <option value="3">3 Stars</option>
+            <option value="2">2 Stars</option>
+            <option value="1">1 Star</option>
+        </select>
+
+    </div>
+
+    <!-- FEEDBACK TABLE -->
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Student Name</th>
+                    <th>Department</th>
+                    <th>Category</th>
+                    <th>Rating</th>
+                    <th>Comments</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="feedbackTable">
+                <tr>
+                    <td colspan="9">Loading feedback...</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="js/feedback.js"></script>
+
+</body>
+</html>
