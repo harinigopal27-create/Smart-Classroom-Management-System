@@ -193,6 +193,7 @@ ACTION BUTTONS
     transform:translateY(-4px);
 
 }
+
 /* ==========================================
 REPORT CARDS
 ========================================== */
@@ -348,6 +349,29 @@ CARD COLORS
     background:linear-gradient(135deg,#0f766e,#2dd4bf);
 
 }
+
+/* ==========================================
+NEW MODULE CARD COLORS
+========================================== */
+
+.maintenance{
+
+    background:linear-gradient(135deg,#c2410c,#fb923c);
+
+}
+
+.performance{
+
+    background:linear-gradient(135deg,#1d4ed8,#60a5fa);
+
+}
+
+.feedback{
+
+    background:linear-gradient(135deg,#7e22ce,#c084fc);
+
+}
+
 /* ==========================================
 SUMMARY SECTION
 ========================================== */
@@ -521,6 +545,7 @@ GRAPH SECTION
     height:100% !important;
 
 }
+
 /* ==========================================
 MODULE REPORT
 ========================================== */

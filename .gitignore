@@ -4,3 +4,6 @@ node_modules/
 .env
 *.log
 .vscode/
+
+# Local database credentials
+application-local.properties

@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Performance Analytics</title>
+
+<link rel="stylesheet" href="css/performance.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <div class="top-bar">
+
+        <div>
+            <h1>📈 Student Performance Analytics</h1>
+            <p>Monitor and analyze student academic performance</p>
+        </div>
+
+        <div class="top-buttons">
+
+            <button class="dashboard-btn"
+            onclick="window.location.href='dashboard.html'">
+                🏠 Dashboard
+            </button>
+
+            <button class="refresh-btn" onclick="loadAnalytics()">
+                🔄 Refresh
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- SUMMARY CARDS -->
+
+    <div class="summary-cards">
+
+        <div class="summary-card blue">
+            <h3>Total Students</h3>
+            <h2 id="totalStudents">0</h2>
+        </div>
+
+        <div class="summary-card purple">
+            <h3>Average Marks</h3>
+            <h2 id="averageMarks">0%</h2>
+        </div>
+
+        <div class="summary-card orange">
+            <h3>Average Attendance</h3>
+            <h2 id="averageAttendance">0%</h2>
+        </div>
+
+        <div class="summary-card green">
+            <h3>Excellent Performers</h3>
+            <h2 id="excellentStudents">0</h2>
+        </div>
+
+    </div>
+
+
+    <!-- FILTER SECTION -->
+
+    <div class="filter-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by student name or roll number">
+
+        <select id="departmentFilter">
+
+            <option value="">All Departments</option>
+            <option value="CSE">CSE</option>
+            <option value="AIML">AIML</option>
+            <option value="IT">IT</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+
+        </select>
+
+        <button class="search-btn" onclick="displayStudents()">
+            Search
+        </button>
+
+        <button class="reset-btn" onclick="resetFilters()">
+            Reset
+        </button>
+
+    </div>
+
+
+    <!-- PERFORMANCE FILTERS -->
+
+    <div class="performance-filters">
+
+        <button class="filter-btn active"
+        onclick="filterPerformance('All',this)">
+            All Students
+        </button>
+
+        <button class="filter-btn"
+        onclick="filterPerformance('Excellent',this)">
+            Excellent
+        </button>
+
+        <button class="filter-btn"
+        onclick="filterPerformance('Good',this)">
+            Good
+        </button>
+
+        <button class="filter-btn"
+        onclick="filterPerformance('Average',this)">
+            Average
+        </button>
+
+        <button class="filter-btn"
+        onclick="filterPerformance('Needs Improvement',this)">
+            Needs Improvement
+        </button>
+
+    </div>
+
+
+    <!-- STUDENT PERFORMANCE TABLE -->
+
+    <div class="table-container">
+
+        <h2>Student Performance Details</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Roll Number</th>
+                    <th>Student Name</th>
+                    <th>Department</th>
+                    <th>Average Marks</th>
+                    <th>Attendance</th>
+                    <th>Grade</th>
+                    <th>Performance</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="performanceTable">
+
+                <tr>
+                    <td colspan="7">
+                        Loading student performance...
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- CHART SECTION -->
+
+    <div class="charts-section">
+
+        <!-- DEPARTMENT-WISE AVERAGE MARKS -->
+
+        <div class="chart-card">
+
+            <h2>Department-wise Average Marks</h2>
+
+            <canvas id="departmentChart"></canvas>
+
+        </div>
+
+
+        <!-- PERFORMANCE DISTRIBUTION -->
+
+        <div class="chart-card">
+
+            <h2>Performance Distribution</h2>
+
+            <canvas id="performanceChart"></canvas>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+<!-- CHART JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="js/performance.js"></script>
+
+</body>
+
+</html>
